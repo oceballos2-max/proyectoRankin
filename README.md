@@ -1,1 +1,1 @@
-# proyectoRankin
+estos serían los archivos que necesita para que cargue el proyecto:En la carpeta principal proyectoRankin/ se encuentran Program.cs y appsettings.json; dentro de la carpeta proyectoRankin/Data/ están ApplicationDbContext.cs, Jugador.cs, Heroe.cs y EstadisticaJugador.cs; en la carpeta proyectoRankin/Components/Pages/ se ubica Home.razor; y finalmente, en la carpeta proyectoRankin/Migrations/ se encuentran los archivos de migración generados por Entity Framework Core.
